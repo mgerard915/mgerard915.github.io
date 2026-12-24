@@ -2,7 +2,7 @@
 layout: page
 title: Outreach
 permalink: /outreach/
-description: 
+description:
 nav: true
 nav_order: 2
 display_categories: [work, fun]

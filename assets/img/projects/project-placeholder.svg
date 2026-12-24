@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360" role="img" aria-labelledby="title description">
+  <title id="title">Project image placeholder</title>
+  <desc id="description">Replace this placeholder with an image for your project.</desc>
+  <rect width="600" height="360" fill="#e8eef5"/>
+  <circle cx="300" cy="142" r="52" fill="#c4d2e1"/>
+  <path d="M92 300 218 188l78 68 64-50 148 94H92Z" fill="#9eb3c8"/>
+  <text x="300" y="338" fill="#334155" font-family="sans-serif" font-size="18" text-anchor="middle">Replace with your project image</text>
+</svg>

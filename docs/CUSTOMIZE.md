@@ -512,7 +512,7 @@ Note that `posts` is also a collection, but it is a default collection created a
 
 ## Creating new projects
 
-You can create new projects by adding new Markdown files in the [\_projects](../_projects/) directory. The easiest way to do this is to copy an existing project and modify it.
+For this site, duplicate [`_projects/project-template.md`](../_projects/project-template.md) to create one Markdown file per project in the [\_projects](../_projects/) directory. Replace the title, summary, tags, image, and body with your project details. Set `image_side` to `left` or `right` to position the image beside the text, and change `published: false` to `published: true` when ready. Published projects render inline on the Research page; they do not get separate project pages.
 
 ## Adding some news
 
@@ -520,7 +520,7 @@ You can add news in the about page by adding new Markdown files in the [\_news](
 
 ## Adding Collections
 
-al-folio uses Jekyll [collections](https://jekyllrb.com/docs/collections/) to let you break up your work into categories. The starter comes with four default collections, all declared under `collections:` in [\_config.yml](../_config.yml): `news`, `projects`, `books`, and `teachings`. Items from the `news` collection are automatically displayed on the home page, items from the `projects` collection are displayed on a responsive grid on the projects page, items from the `books` collection are displayed on its own `bookshelf` page inside `submenus`, and items from the `teachings` collection are displayed as course pages (see [Creating a teachings collection](#creating-a-teachings-collection) below).
+al-folio uses Jekyll [collections](https://jekyllrb.com/docs/collections/) to let you break up your work into categories. The starter comes with four default collections, all declared under `collections:` in [\_config.yml](../_config.yml): `news`, `projects`, `books`, and `teachings`. Items from the `news` collection are automatically displayed on the home page. In this site, published project items are displayed inline on the Research page, and standalone project-page output is disabled. In a standard al-folio site, projects can instead be displayed on a responsive grid. Items from the `books` collection are displayed on its own `bookshelf` page inside `submenus`, and items from the `teachings` collection are displayed as course pages (see [Creating a teachings collection](#creating-a-teachings-collection) below).
 
 You can easily create your own collections for any type of content—teaching materials, courses, apps, short stories, or whatever suits your needs.
 
