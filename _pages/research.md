@@ -19,7 +19,7 @@ Duplicate `_projects/project-template.md` for each project, then replace its tit
       <img src="{{ project.img | relative_url }}" alt="{{ project.title | escape }}" style="flex: 0 1 15rem; width: 100%; max-width: 15rem; height: auto;">
     {% endif %}
     <div style="flex: 1 1 18rem; min-width: 0;">
-      <h2><a href="{{ project.url | relative_url }}">{{ project.title | escape }}</a></h2>
+      <h2>{{ project.title | escape }}</h2>
       <p>{{ project.description | escape }}</p>
       {% if project.tags %}
         <p><strong>Keywords:</strong>
@@ -28,6 +28,7 @@ Duplicate `_projects/project-template.md` for each project, then replace its tit
           {% endfor %}
         </p>
       {% endif %}
+      {{ project.content }}
     </div>
     {% if project.image_side != "left" and project.img %}
       <img src="{{ project.img | relative_url }}" alt="{{ project.title | escape }}" style="flex: 0 1 15rem; width: 100%; max-width: 15rem; height: auto;">
