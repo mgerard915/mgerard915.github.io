@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://mgerard915.github.io/sitemap.xml
