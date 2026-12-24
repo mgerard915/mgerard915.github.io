@@ -8,4 +8,4 @@ description:
 toc:
   sidebar: left
 ---
-<iframe src="/assets/pdf/my-cv.pdf" width="100%" height="900" title="CV"></iframe> 
+<iframe src="/assets/pdf/Gerard_CV.pdf" width="100%" height="900" title="CV"></iframe> 
