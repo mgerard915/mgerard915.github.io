@@ -1,6 +1,6 @@
 ---
 title: Exotic Supernovae
-description: 2016iet: An Extreme Type I SNe
+description: 2016iet - An Extreme Type I SNe
 published: true
 importance: 1
 category: research
