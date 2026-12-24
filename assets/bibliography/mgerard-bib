@@ -1,0 +1,18 @@
+@ARTICLE{2026ApJ..1002...70G,
+       author = {{Gerard}, Madison and {Andrews}, Jennifer E. and {Clayton}, Geoffrey C. and {Sand}, David J. and {Bostroem}, K. Azalee and {Pearson}, Jeniveve and {Dastidar}, Raya and {Ravi}, Aravind P. and {Ransome}, Conor L. and {Subrayan}, Bhagya and et al.},
+        title = "{SN 2024abfl: A Flat-plateau, Low-luminosity Type IIP Supernova with Early Circumstellar Matter Interaction}",
+      journal = {\apj},
+     keywords = {Supernovae, Core-collapse supernovae, Type II supernovae, Circumstellar matter, High Energy Astrophysical Phenomena},
+         year = 2026,
+        month = may,
+       volume = {1002},
+       number = {1},
+          eid = {70},
+        pages = {70},
+          doi = {10.3847/1538-4357/ae5a3a},
+archivePrefix = {arXiv},
+       eprint = {2601.02638},
+ primaryClass = {astro-ph.HE},
+       adsurl = {https://scixplorer.org/abs/2026ApJ..1002...70G},
+      adsnote = {Provided by the SAO/NASA Astrophysics Data System}
+}
