@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://astromads.github.io/sitemap.xml
+Sitemap: https://mgerard915.github.io/sitemap.xml
